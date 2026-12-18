@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-valley.svg",
+  "backgroundColor": "#f5f0e3",
+  "foregroundColor": "#1b2230",
+  "strongColor": "#6b8f23",
+  "weakColor": "#4b5566",
+  "radarColor": "#6b8f23",
+  "growingAnimation": true,
+  "contribColors": ["#e9e2cf", "#c6dd8a", "#a9d13c", "#7fb12d", "#4f6b17"]
+}
